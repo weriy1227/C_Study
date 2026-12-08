@@ -13,10 +13,22 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Source Files\Test01">
+      <UniqueIdentifier>{fc149be8-310e-4e92-adab-a7c7e37189a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Study01">
+      <UniqueIdentifier>{79f0efeb-755d-48f3-9b3e-bb38aab2ac9f}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="ShorcutKey.c">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="Test01_1_Escape.c">
+      <Filter>Source Files\Test01</Filter>
+    </ClCompile>
+    <ClCompile Include="Test01_2_Printf.c">
+      <Filter>Source Files\Test01</Filter>
+    </ClCompile>
+    <ClCompile Include="Study01.md">
+      <Filter>Source Files\Study01</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
