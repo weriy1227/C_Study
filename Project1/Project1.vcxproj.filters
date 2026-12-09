@@ -19,6 +19,9 @@
     <Filter Include="Source Files\Study01">
       <UniqueIdentifier>{79f0efeb-755d-48f3-9b3e-bb38aab2ac9f}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\Test02">
+      <UniqueIdentifier>{1db33b37-0faf-4920-ad42-ffdaf98cff80}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Test01_1_Escape.c">
@@ -29,6 +32,27 @@
     </ClCompile>
     <ClCompile Include="Study01.md">
       <Filter>Source Files\Study01</Filter>
+    </ClCompile>
+    <ClCompile Include="Test01_3_Swap.c">
+      <Filter>Source Files\Test01</Filter>
+    </ClCompile>
+    <ClCompile Include="Test02_1_Operator.c">
+      <Filter>Source Files\Test02</Filter>
+    </ClCompile>
+    <ClCompile Include="Test02_2_Float.c">
+      <Filter>Source Files\Test02</Filter>
+    </ClCompile>
+    <ClCompile Include="Test02_3-1_increase.c">
+      <Filter>Source Files\Test02</Filter>
+    </ClCompile>
+    <ClCompile Include="Test02_3-2_prefix.c">
+      <Filter>Source Files\Test02</Filter>
+    </ClCompile>
+    <ClCompile Include="Test01_4-1_input.c">
+      <Filter>Source Files\Test01</Filter>
+    </ClCompile>
+    <ClCompile Include="Test01_4-2_input.c">
+      <Filter>Source Files\Test01</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
