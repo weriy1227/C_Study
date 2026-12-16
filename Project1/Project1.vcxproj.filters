@@ -72,6 +72,18 @@
     <ClCompile Include="Study01_printf.md">
       <Filter>Source Files\Study01</Filter>
     </ClCompile>
+    <ClCompile Include="Test02_4-1_float.c">
+      <Filter>Source Files\Test02</Filter>
+    </ClCompile>
+    <ClCompile Include="Test02_4-2_float.c">
+      <Filter>Source Files\Test02</Filter>
+    </ClCompile>
+    <ClCompile Include="Test02_4-3_float.c">
+      <Filter>Source Files\Test02</Filter>
+    </ClCompile>
+    <ClCompile Include="Test02_5-1.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="Study1_const.md">
