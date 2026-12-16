@@ -30,9 +30,6 @@
     <ClCompile Include="Test01_2_Printf.c">
       <Filter>Source Files\Test01</Filter>
     </ClCompile>
-    <ClCompile Include="Study01.md">
-      <Filter>Source Files\Study01</Filter>
-    </ClCompile>
     <ClCompile Include="Test01_3_Swap.c">
       <Filter>Source Files\Test01</Filter>
     </ClCompile>
@@ -54,5 +51,31 @@
     <ClCompile Include="Test01_4-2_input.c">
       <Filter>Source Files\Test01</Filter>
     </ClCompile>
+    <ClCompile Include="Test01_5-1_const.c">
+      <Filter>Source Files\Test01</Filter>
+    </ClCompile>
+    <ClCompile Include="Test01_5-2_const.c">
+      <Filter>Source Files\Test01</Filter>
+    </ClCompile>
+    <ClCompile Include="Test01_5-3_const.c">
+      <Filter>Source Files\Test01</Filter>
+    </ClCompile>
+    <ClCompile Include="Test01_6-1_init.c">
+      <Filter>Source Files\Test01</Filter>
+    </ClCompile>
+    <ClCompile Include="Test01_6-2_init.c">
+      <Filter>Source Files\Test01</Filter>
+    </ClCompile>
+    <ClCompile Include="Test01_6-3_init.c">
+      <Filter>Source Files\Test01</Filter>
+    </ClCompile>
+    <ClCompile Include="Study01_printf.md">
+      <Filter>Source Files\Study01</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Study1_const.md">
+      <Filter>Source Files\Study01</Filter>
+    </None>
   </ItemGroup>
 </Project>
