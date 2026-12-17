@@ -82,7 +82,7 @@
       <Filter>Source Files\Test02</Filter>
     </ClCompile>
     <ClCompile Include="Test02_5-1.c">
-      <Filter>Source Files</Filter>
+      <Filter>Source Files\Test02</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
